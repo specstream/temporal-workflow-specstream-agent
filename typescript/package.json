@@ -1,0 +1,28 @@
+{
+  "name": "temporal-workflow-specstream-agent",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "commonjs",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "worker": "node lib/worker.js",
+    "start": "node lib/client.js",
+    "test": "tsc && node --test lib/test/research.test.js"
+  },
+  "dependencies": {
+    "@temporalio/activity": "^1.27.0",
+    "@temporalio/client": "^1.27.0",
+    "@temporalio/worker": "^1.27.0",
+    "@temporalio/workflow": "^1.27.0"
+  },
+  "devDependencies": {
+    "@temporalio/testing": "^1.27.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
